@@ -1,0 +1,18 @@
+{
+  "minecraft": {
+    "version": "1.21.1",
+    "modLoaders": [
+      {
+        "id": "fabric-0.16.10",
+        "primary": true
+      }
+    ]
+  },
+  "manifestType": "minecraftModpack",
+  "manifestVersion": 1,
+  "name": "Mon Serveur Fabric 1.21.1",
+  "version": "1.0.0",
+  "author": "MOON_SHOOT",
+  "files": [],
+  "overrides": "overrides"
+}
